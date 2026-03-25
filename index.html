@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeSims: Dev Edition</title>
+    <script src="scripts.js" defer></script>
+    <link rel="stylesheet" href="styles.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <h1>Simulador de Vida</h1>
+            <div class="header-info">
+                <p id="dia">Dia: 1</p>
+                <p id="periodo" class="tag-manha">Manhã</p>
+            </div>
+        </header>
+
+        <section class="status-bar">
+            <div class="status-card intelligence">
+                <span class="status-label">Inteligência</span>
+                <span id="inteligencia" class="status-value">0</span>
+            </div>
+            <div class="status-card money">
+                <span class="status-label">Dinheiro</span>
+                <span id="dinheiro" class="status-value">R$ 0</span>
+            </div>
+            <div class="status-card happiness">
+                <span class="status-label">Felicidade</span>
+                <span id="felicidade" class="status-value">100</span>
+            </div>
+            <div class="status-card strength">
+                <span class="status-label">Força</span>
+                <span id="forca" class="status-value">0</span>
+            </div>
+        </section>
+
+        <section class="actions-bar">
+            <h2>Ações</h2>
+            <div class="buttons-grid">
+                <button onclick="estudar()" class="btn-action estudiar">Estudar</button>
+                <button onclick="trabalhar()" class="btn-action trabalhar">Trabalhar</button>
+                <button onclick="academia()" class="btn-action academia">Ir à Academia</button>
+                <button onclick="aumentarfelicidade()" class="btn-action diversao">Se Divertir</button>
+                <button onclick="procurarEmprego()" class="btn-action procurar">Procurar Trabalho</button>
+                <button onclick="Passarhora()" class="btn-action passar-hora">Passar Hora</button>
+            </div>
+        </section>
+    </div>
+
+    <div id="popup-overlay"></div>
+    <div id="popup" style="display: none;">
+        <p id="popup-texto"></p>
+        <div class="popup-buttons">
+            <button onclick="escolha1()" class="btn-popup-primary"></button>
+            <button onclick="escolha2()" class="btn-popup-secondary"></button>
+        </div>
+    </div>
+    
+</body>
+</html>
